@@ -1,4 +1,4 @@
-Welcome to the general wiki!
+Welcome to the CPL Makerlab wiki!
 
 *   Activity Repository
 *   How-To Guides
